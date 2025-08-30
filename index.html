@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang='en'>
+    <head>
+        <title>Homework #4: D3 Transitions - CSE 578 - Spring 2025</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" />
+        <script src="https://d3js.org/d3.v7.min.js"></script>
+        <script src="https://d3js.org/d3-scale-chromatic.v1.min.js"></script>
+        <script src="https://d3js.org/d3-geo-projection.v2.min.js"></script>
+        <script src="//d3js.org/topojson.v1.min.js"></script>
+        <script src="mattunu1.js"></script>
+        <link rel="stylesheet" href="mattunu1.css">
+     
+    </head>
+    <body>
+        <center>
+        <div class="myContainer">
+            <h1 class="text-center">Homework #4: D3 Transitions</h1>
+            <h3 class="text-center">Mohana samara simha reddy Attunuru - mattunu1@asu.edu</h3>
+            <hr>
+              <div>
+                <div id="control_div">
+                    <!-- <div style="margin-right: 10px;">
+                        Change to accurate map
+                        <input type="checkbox" id="accuratemap" name="accuratemap" onclick="drawaccuratemap()">
+                    </div> -->
+                    <div>Attribute
+                        <select id="attribute1" onchange="selectattribute1()">
+                            <option selected value="1">Totals.Capital outlay</option>
+                            <option value="2">Details.Financial Aid.Assistance and Subsidies</option>
+                            <option value="3">Details.Miscellaneous general revenue</option>
+                            <option value="4">Details.Utilities.Utilities Current Operation</option>
+                            <option value="5">Details.Financial Aid.Cash and Securities Total</option>
+                          </select>
+                    </div>
+                    <div>
+                        Attribute Scale
+                        <select id="attribute2" onchange="selectattribute2()">
+                            <option   selected value="1">Scaled as per currently selected year</option>
+                            <option   value="2">Scaled as per all year values</option>
+                            
+                          </select>
+                        
+                          
+                    </div>
+                    <div>Year
+                        <input type="number" id="yearinput" onkeyup="numberchanged()" placeholder="Enter year from 1992-2019">
+                    </div>
+                    <div>
+                        <button id="playbtn" value="play" onclick="play()">Play</button>
+                    </div>
+                   
+                </div>
+                <div>
+            <div id="hexmap_div" class="border border-dark rounded bg-light shadow-sm">
+                   Hexmap
+                    <svg id="hexmap_svg">
+                        <!-- <g id="path_g"></g>
+                        <g id="labels_g"></g> -->
+                        <svg id="colorlegend">
+                            <image id="image"></image>
+                            <g id="g">
+                                <text id="text"></text>
+                            </g>
+                        </svg>
+                    </svg>
+            </div>
+           
+            <div id="linechart_div" class="border border-dark rounded bg-light shadow-sm">
+                    <span id="flow_label">Line chart</span>
+                    <svg id="linechart_svg"></svg>
+            </div>
+        </div>
+        </div>
+        </div>
+    </center>
+    </body>
+</html> 

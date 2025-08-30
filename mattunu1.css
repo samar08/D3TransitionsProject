@@ -1,0 +1,47 @@
+/* body{
+    max-width: 1400px;
+    max-height: 1920px; 
+} */
+.myContainer {
+    margin:auto;
+    width:1400px;
+    max-width: 1400px;
+    max-height: 1920px;
+}
+#hexmap_svg,#linechart_svg {
+    width: 680px;
+    height:600px;
+    background-color: white;
+    border: 1px solid lightgray;
+    border-radius: 3px;
+}
+#hexmap_div{
+  float:left;
+    width:700px;
+    padding:10px;
+}
+#linechart_div {
+    float:right;
+    width:700px;
+    padding:10px;
+   
+} 
+#control_div{
+    justify-content: center;
+    max-width:1400px;
+    height:25px;
+    display: flex;
+    padding: 5px;
+    margin:15px;
+}
+#yearinput{
+    width:220px;
+    height:25px;
+}
+#playbtn{
+    
+    
+    height:25px;
+    font-size: 14px;
+}
+
